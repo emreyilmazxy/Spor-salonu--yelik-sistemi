@@ -6,11 +6,13 @@
 
 ## 📋 Proje Özeti
 
-4 şubeli spor salonu zinciri için **Web Tabanlı Üyelik ve Randevu Yönetim Sistemi** iş analizi projesidir.
+4 şubeli spor salonu zinciri için tasarlanmış Web Tabanlı Üyelik ve Randevu Yönetim Sistemi iş analizi çalışmasıdır.
 
-**Mevcut Durum:** Excel, WhatsApp ve sözlü iletişim ile yürütülen manuel süreçler → Veri tutarsızlıkları, çakışmalar, takip zorluğu
+Bu proje; kısıtlı zaman ve kaynaklar altında, iş analizi metodolojilerini öğrenmek ve pratik etmek amacıyla hazırlanmış temel seviye bir case study niteliğindedir. Mevcut durumda Excel, WhatsApp ve sözlü iletişimle yürütülen manuel süreçler referans alınarak, yaşanan operasyonel problemler analiz edilmiştir.
 
-**Hedef:** Merkezi, web tabanlı, ölçeklenebilir dijital sistem
+Çalışmanın odağı; manuel süreçlerin yol açtığı veri tutarsızlıkları, randevu çakışmaları ve takip zorluklarını görünür kılmak ve bu problemlere yönelik örnek bir dijital çözüm yaklaşımı ortaya koymaktır.
+
+Bu case study; öğrenme ve uygulama amaçlı hazırlanmış olup, ilerleyen süreçlerde daha kapsamlı ve profesyonel seviyede farklı projeler üretmek için bir temel ve referans niteliği taşımaktadır.
 
 ---
 
